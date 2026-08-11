@@ -1,0 +1,7 @@
+Conclusion
+
+1. Students with higher attendance generally achieved better final scores.
+2. Robotics students had the highest average final score.
+3. Several students with attendance below 75% had lower final scores.
+4. Attendance appears to have a positive relationship with academic performance.
+5. Data analysis helps identify students who may need academic support.
